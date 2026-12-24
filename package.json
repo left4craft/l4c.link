@@ -17,6 +17,6 @@
 	"homepage": "https://github.com/left4craft/l4c.link#readme",
 	"devDependencies": {
 		"eslint": "^7.32.0",
-		"wrangler": "2.1.15"
+		"wrangler": "^4.177.0"
 	}
 }
